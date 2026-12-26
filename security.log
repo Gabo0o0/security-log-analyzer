@@ -1,0 +1,12 @@
+2026-12-20 09:15:22 INFO User logged in successfully
+2026-12-20 09:17:10 WARNING Failed login attempt
+2026-12-20 09:18:45 ERROR Database connection failed
+2026-12-20 09:20:11 INFO System started
+2026-12-20 09:22:30 WARNING High CPU usage
+2026-12-20 09:25:02 ERROR File access denied
+2026-12-20 09:27:15 WARNING Suspicious login attempt
+2026-12-20 10:30:15 WARNING Failed login attempt from 192.0.2.10
+2026-12-20 10:31:20 WARNING Failed login attempt from 198.51.100.23
+2026-12-24 12:00:00 INFO Server connected to 172.16.0.5
+2026-12-24 12:00:00 WARNING Failed login attempt from 172.16.0.259
+2026-12-26 16:00:00 WARNING Failed login attempt from 192.0.2.10
